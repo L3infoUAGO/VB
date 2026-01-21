@@ -8,3 +8,7 @@ D:\Github UAGO VB\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.vbproj.
 D:\Github UAGO VB\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.exe
 D:\Github UAGO VB\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.xml
 D:\Github UAGO VB\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.pdb
+D:\Github Istago VB\VB\CalculProduit\CalculProduit\bin\Debug\CalculProduit.exe.config
+D:\Github Istago VB\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.exe
+D:\Github Istago VB\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.xml
+D:\Github Istago VB\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.pdb
