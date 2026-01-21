@@ -32,3 +32,7 @@ C:\Users\LABO\Desktop\VIRGINIE\VB\CalculProduit\CalculProduit\bin\Debug\CalculPr
 C:\Users\LABO\Desktop\VIRGINIE\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.Form1.resources
 C:\Users\LABO\Desktop\VIRGINIE\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.Resources.resources
 C:\Users\LABO\Desktop\VIRGINIE\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.vbproj.GenerateResource.Cache
+C:\Users\User\Desktop\projet github\projet vb\VB\CalculProduit\CalculProduit\bin\Debug\CalculProduit.exe.config
+C:\Users\User\Desktop\projet github\projet vb\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.exe
+C:\Users\User\Desktop\projet github\projet vb\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.xml
+C:\Users\User\Desktop\projet github\projet vb\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.pdb
