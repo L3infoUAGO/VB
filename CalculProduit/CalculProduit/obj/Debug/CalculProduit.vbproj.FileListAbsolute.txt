@@ -1,0 +1,10 @@
+D:\Github UAGO VB\VB\CalculProduit\CalculProduit\bin\Debug\CalculProduit.exe.config
+D:\Github UAGO VB\VB\CalculProduit\CalculProduit\bin\Debug\CalculProduit.exe
+D:\Github UAGO VB\VB\CalculProduit\CalculProduit\bin\Debug\CalculProduit.pdb
+D:\Github UAGO VB\VB\CalculProduit\CalculProduit\bin\Debug\CalculProduit.xml
+D:\Github UAGO VB\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.Form1.resources
+D:\Github UAGO VB\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.Resources.resources
+D:\Github UAGO VB\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.vbproj.GenerateResource.Cache
+D:\Github UAGO VB\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.exe
+D:\Github UAGO VB\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.xml
+D:\Github UAGO VB\VB\CalculProduit\CalculProduit\obj\Debug\CalculProduit.pdb
